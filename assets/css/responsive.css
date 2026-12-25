@@ -1,0 +1,42 @@
+﻿/* responsive.css */
+@media (max-width:760px){
+  .brand{font-size:17px}.brand .b-sw{width:24px;height:24px}
+  .icon-btn{width:40px;height:40px}.icon-btn.big{width:44px;height:44px}
+  .bookbar{gap:5px;padding:6px 8px 8px}.bookbar .sp{display:none}
+  #btnFirst,#btnLast{display:none}
+  .pg-ind{min-width:76px;padding:4px 10px;font-size:18px}
+  .tab .tl{font-size:12px}
+  .sheet>div{padding:14px 12px 8px}
+  .sheet-title h2{font-size:26px}
+  .it-title{font-size:25px}
+  .it-banner.live{grid-template-columns:1fr}
+  .cd-i{min-width:58px}.cd-i b{font-size:28px}
+  .ev-card{margin-left:18px;padding:10px 12px}.ev-card .dot{left:-40px}.timeline{padding-left:18px}.timeline::before{left:9px}
+  .ec-title{font-size:20px}
+  .tr-grid{grid-template-columns:1fr 1fr;gap:10px}.tr-media{height:100px}.tr-b h3{font-size:20px}.tr-b p{font-size:16px}
+  #thumbPanel.open{max-height:210px}
+  .th{width:108px;height:155px}.th .pg{width:108px;height:155px;--k:.18}
+  .book-hint{font-size:14px;bottom:4px}
+}
+@media (max-width:420px){
+  .tr-grid{grid-template-columns:1fr}
+  .qr-card{flex-direction:column;align-items:flex-start}
+  .tab{padding:6px 2px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  #topbar{padding-top:calc(var(--safe-t) + 2px);padding-bottom:2px}.icon-btn{width:36px;height:36px}
+  #tabbar{padding-top:2px;padding-bottom:calc(2px + var(--safe-b))}.tab .tl{display:none}
+  .w-toran{width:min(260px,40vw)}.w-sw{display:none}.w-scene{opacity:.5}
+}
+@media (hover:none){.tr-card:hover{transform:none}}
+@media print{#topbar,#tabbar,.bookbar,#particles,#welcome,#preloader{display:none!important}body{overflow:visible;background:#fff}}
+
+@media (min-width:900px){
+  #topbar{gap:24px}
+  #topbar #tabbar{border:0;background:none;padding:0;flex:1;justify-content:center;gap:6px;max-width:760px}
+  #topbar #tabbar .tab{flex-direction:row;gap:8px;padding:8px 14px;max-width:none;flex:none}
+  #topbar #tabbar .tab .tl{font-size:15px}
+  #topbar #tabbar .tab.on::before{top:auto;bottom:-7px;left:14px;right:14px}
+  #topbar #tabbar .tab .dot-n{top:-2px;right:-2px}
+}
+
